@@ -1,0 +1,39 @@
+====================================================
+               PLESIRAN YUK - BUKTI TIKET           
+====================================================
+ Waktu Transaksi : 2026-07-31 23:16:47
+ Nama Pemesan    : Udin
+ Keberangkatan   : Jakarta
+ Kota Tujuan     : Bali
+----------------------------------------------------
+ Rincian Tiket:
+ - Tiket Dewasa   : 7 x Rp650.000 = Rp4.550.000
+ - Tiket Anak-anak: 1 x Rp400.000 = Rp400.000
+----------------------------------------------------
+ TOTAL BAYAR     : Rp4.950.000
+====================================================
+        Terima Kasih Telah Menggunakan Plesiran Yuk! 
+====================================================
+
+
+====================================================
+               PLESIRAN YUK - BUKTI TIKET           
+====================================================
+ Waktu Transaksi : 2026-08-14 23:47:57
+ Nama Pemesan    : Udin
+ Keberangkatan   : Surabaya
+ Kota Tujuan     : Bandung
+ Paket Wisata    : Paket Wisata Bandung: Kawah Putih & Gunung Tangkuban Perahu
+ Durasi Wisata   : 2 Hari
+----------------------------------------------------
+ Rincian Tiket Per Hari:
+ - Tiket Dewasa   : 3 x Rp220.000 = Rp660.000 /hari
+ - Tiket Anak-anak: 4 x Rp130.000 = Rp520.000 /hari
+----------------------------------------------------
+ Subtotal (2 Hari) : Rp2.360.000
+ TOTAL BAYAR     : Rp2.360.000
+====================================================
+        Terima Kasih Telah Menggunakan Plesiran Yuk! 
+====================================================
+
+

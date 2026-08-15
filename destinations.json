@@ -1,0 +1,127 @@
+[
+  {
+    "origin": "Jakarta",
+    "destinations": [
+      {
+        "cityName": "Bandung",
+        "priceAdult": 150000,
+        "priceChild": 90000,
+        "description": "Paket Wisata Bandung: Kawah Putih & Gunung Tangkuban Perahu",
+        "images": [
+          "images/bandung_tangkuban.jpg",
+          "images/bandung_kawahputih.jpg"
+        ]
+      },
+      {
+        "cityName": "Yogyakarta",
+        "priceAdult": 250000,
+        "priceChild": 150000,
+        "description": "Paket Wisata Yogyakarta: Candi Borobudur & Candi Prambanan",
+        "images": [
+          "images/jogja_borobudur.jpg",
+          "images/jogja_prambanan.jpg"
+        ]
+      },
+      {
+        "cityName": "Bali",
+        "priceAdult": 450000,
+        "priceChild": 250000,
+        "description": "Paket Wisata Bali: Pura Tanah Lot & Pura Uluwatu",
+        "images": [
+          "images/bali_tanahlot.jpg",
+          "images/bali_uluwatu.jpg"
+        ]
+      },
+      {
+        "cityName": "Lombok",
+        "priceAdult": 500000,
+        "priceChild": 300000,
+        "description": "Paket Wisata Lombok: Gunung Rinjani & Pantai Gili Trawangan",
+        "images": [
+          "images/lombok_rinjani.jpg",
+          "images/lombok_gili.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Surabaya",
+    "destinations": [
+      {
+        "cityName": "Bandung",
+        "priceAdult": 220000,
+        "priceChild": 130000,
+        "description": "Paket Wisata Bandung: Kawah Putih & Gunung Tangkuban Perahu",
+        "images": [
+          "images/bandung_tangkuban.jpg",
+          "images/bandung_kawahputih.jpg"
+        ]
+      },
+      {
+        "cityName": "Yogyakarta",
+        "priceAdult": 180000,
+        "priceChild": 110000,
+        "description": "Paket Wisata Yogyakarta: Candi Borobudur & Candi Prambanan",
+        "images": [
+          "images/jogja_borobudur.jpg",
+          "images/jogja_prambanan.jpg"
+        ]
+      },
+      {
+        "cityName": "Bali",
+        "priceAdult": 320000,
+        "priceChild": 190000,
+        "description": "Paket Wisata Bali: Pura Tanah Lot & Pura Uluwatu",
+        "images": [
+          "images/bali_tanahlot.jpg",
+          "images/bali_uluwatu.jpg"
+        ]
+      },
+      {
+        "cityName": "Lombok",
+        "priceAdult": 380000,
+        "priceChild": 220000,
+        "description": "Paket Wisata Lombok: Gunung Rinjani & Pantai Gili Trawangan",
+        "images": [
+          "images/lombok_rinjani.jpg",
+          "images/lombok_gili.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Bandung",
+    "destinations": [
+      {
+        "cityName": "Yogyakarta",
+        "priceAdult": 210000,
+        "priceChild": 125000,
+        "description": "Paket Wisata Yogyakarta: Candi Borobudur & Candi Prambanan",
+        "images": [
+          "images/jogja_borobudur.jpg",
+          "images/jogja_prambanan.jpg"
+        ]
+      },
+      {
+        "cityName": "Bali",
+        "priceAdult": 470000,
+        "priceChild": 270000,
+        "description": "Paket Wisata Bali: Pura Tanah Lot & Pura Uluwatu",
+        "images": [
+          "images/bali_tanahlot.jpg",
+          "images/bali_uluwatu.jpg"
+        ]
+      },
+      {
+        "cityName": "Lombok",
+        "priceAdult": 520000,
+        "priceChild": 310000,
+        "description": "Paket Wisata Lombok: Gunung Rinjani & Pantai Gili Trawangan",
+        "images": [
+          "images/lombok_rinjani.jpg",
+          "images/lombok_gili.jpg"
+        ]
+      }
+    ]
+  }
+]
